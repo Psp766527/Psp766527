@@ -169,7 +169,7 @@ That curiosity led me to explore Large Language Models and AI-powered applicatio
 ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
 ![gRPC](https://img.shields.io/badge/gRPC-244C5A?style=for-the-badge)
 
-**Expertise:** Java 8/9/11/17, Spring Boot, Spring Cloud, Spring WebFlux, Spring Security, Spring Data, JPA, Hibernate, REST APIs, GraphQL, gRPC, Reactive Programming.
+**Expertise:** Java 8/9/11/17/21/25, Spring Boot, Spring Cloud, Spring WebFlux, Spring Security, Spring Data, JPA, Hibernate, REST APIs, GraphQL, gRPC, Reactive Programming.
 
 ### 🏗️ Architecture & Engineering
 
