@@ -160,8 +160,13 @@ I've contributed to enterprise platforms across automotive, banking, insurance, 
 
 ## 🏆 GitHub Achievements
 
-![GitHub Pull Shark](https://img.shields.io/badge/Pull_Shark-00A98F?style=for-the-badge&logo=github&logoColor=white)
-![Arctic Code Vault Contributor](https://img.shields.io/badge/Arctic_Code_Vault_Contributor-00A3E0?style=for-the-badge&logo=github&logoColor=white)
+# 📊 GitHub Stats:
+
+![](https://github-readme-stats.vercel.app/api?username=Psp766527&theme=dark&hide_border=false&include_all_commits=false&count_private=false)
+
+![](https://nirzak-streak-stats.vercel.app/?user=Psp766527&theme=dark&hide_border=false)
+
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=Psp766527&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 ---
 
